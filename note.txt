@@ -1,0 +1,9 @@
+Steps to do while creating a project
+
+// package.json
+// basic server ---> app.js/server.js
+// database connection ---> config
+// secure port number and db url ---> dotenv
+// schema design ---> model
+// controller logic --->f controller
+// routes ---> router
